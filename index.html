@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Conf</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="bg-grid"></div>
+
+    <div class="container">
+
+        <div class="logo">
+            <span class="logo-icon">✦</span>
+            <h3>Coding Conf</h3>
+        </div>
+
+        <h1>
+            Your Journey to Coding Conf<br>
+            2025 Starts Here!
+        </h1>
+
+        <p class="subtitle">
+            Secure your spot at next year's biggest coding conference.
+        </p>
+
+        <form id="ticketForm">
+
+            <label>Upload Avatar</label>
+
+            <div class="upload-box">
+                <input type="file" id="avatar" hidden>
+                <label for="avatar" class="upload-label">
+                    <div class="upload-icon">☁</div>
+                    <p>Drag and drop or click to upload</p>
+                </label>
+            </div>
+
+            <small>
+                Upload your photo (JPG or PNG, max size: 500KB)
+            </small>
+
+            <label>Full Name</label>
+            <input type="text" required>
+
+            <label>Email Address</label>
+            <input
+                type="email"
+                placeholder="example@email.com"
+                required
+            >
+
+            <label>GitHub Username</label>
+            <input
+                type="text"
+                placeholder="@yourusername"
+                required
+            >
+
+            <button type="submit">
+                Generate My Ticket
+            </button>
+
+        </form>
+
+    </div>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
